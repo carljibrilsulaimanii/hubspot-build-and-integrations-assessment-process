@@ -2,7 +2,7 @@
   cto-questions.md -- the day-one CTO questions
   Author:  Jibril Sulaiman
   Date:    2026-10-19
-  What:    The fourteen questions a CTO asks before reading anything. The assessment is
+  What:    The sixteen questions a CTO asks before reading anything. The assessment is
            finished when each has a one-line answer and a link to the evidence.
   Why:     The admin runs the assessment alone; these keep the executive lens in the room.
 -->
@@ -27,3 +27,5 @@ Record them in a table: question, one-line answer, the step that proved it, the 
 | 12 | What would a competent outsider need to run this for a month if the team disappeared? | | | |
 | 13 | What are the three fixes that reduce risk the most for the least work, and who can do them this month? | | | |
 | 14 | What should we stop doing? | | | |
+| 15 | Which integrations are native, which run through middleware and which are custom code, and is each still the right choice at today's volume and cost? | | | |
+| 16 | Where would this portal hit HubSpot's limits first if the team doubled (quoting, permissions, territories, seats per role), and what is the plan? | | | |

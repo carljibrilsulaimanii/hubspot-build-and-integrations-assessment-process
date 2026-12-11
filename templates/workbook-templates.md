@@ -325,3 +325,33 @@ group,rule,contacts,share_of_database,read_at,decision,owner,next_census_date
 ```csv
 email_name,type_marketing_or_automated,send_date,unengaged_box_ticked,list_size,audience_reached,delivered,opened,gap
 ```
+
+## Integration approach (Step 6a)
+
+```csv
+integration,approach_native_ipaas_custom,scopes_needed_vs_available,monthly_cost,volume_at_next_tier,rate_limit_headroom,maintainer,verdict_keep_or_move
+```
+
+## Sync field ownership (Step 6b)
+
+```csv
+integration,object,field,system_of_record,direction,overwrite_or_fill_if_empty,conflict_rule,loop_guard,last_reconciled
+```
+
+## Association labels (Step 4b)
+
+```csv
+from_object,to_object,label,records_with_label,set_by,role_missing
+```
+
+## AI steps (Step 9)
+
+```csv
+step,where_it_runs,what_it_writes_or_sends,human_review_before_release,test_set_and_pass_rate,owner,off_switch
+```
+
+## Roadmap sizing (Step 11c2)
+
+```csv
+item,estimate_hours_low,estimate_hours_high,drivers,assumption,actual_hours
+```
