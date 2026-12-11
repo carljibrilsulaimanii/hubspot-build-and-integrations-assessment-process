@@ -20,9 +20,41 @@ Built by [Jibril Sulaiman](https://github.com/carljibrilsulaimanii).
 
 ## The process at a glance
 
-![The 11 assessment steps grouped into five phases: Prepare, Map, Test, Risk, Decide](diagrams/00-assessment-process-flow.svg)
+![The 11 assessment steps in five phases (Prepare, Map, Test, Risk, Decide), with a pre-SOW quick pass lane underneath](diagrams/00-assessment-process-flow.svg)
 
-Work left to right. Steps 1 to 10 are read-only; Step 11 turns the findings into a scorecard, a risk register and a 30/60/90 roadmap. Blue steps lead with the CTO's lens (rules, risk, what gets fixed first) and green steps with the admin's (what exists, whether it can be trusted, whether it runs). Findings carry forward: a failing integration in Step 6 becomes a risk in Step 9, and a broken scenario in Step 7 becomes a roadmap item in Step 11.
+### How to read the diagram
+
+**Direction and phases.** Read left to right. The eleven steps sit in five phases, and each phase answers one question before the next begins:
+
+| Phase | Steps | The question it answers |
+|---|---|---|
+| Prepare | 1, 2 | What are the rules, and what do the people who use the portal already know is wrong? |
+| Map | 3, 4 | What exists, who owns it, and can a newcomer read it in an hour? |
+| Test | 5 to 8 | Which numbers can be trusted, and does each integration and business event actually work? |
+| Risk | 9, 10 | What would one leaked key, one departure or one missed handoff take down? |
+| Decide | 11 | What gets fixed first, in what order, and for how much effort? |
+
+The thick arrows between phases mean "finish this phase's outputs before starting the next". The thin arrows inside a phase show the order of its steps. Steps 1 to 10 change nothing in the portal; Step 11 changes only the plan.
+
+**The boxes.** Each box is one step: its number in the circle, its name in bold, and, after the arrow, the output it adds to the assessment workbook.
+
+- **1. Ground rules, access, reading** produces the access table: who can see what, and what is off limits.
+- **2. Ask the team first** produces the answer sheet and the CTO questions, gathered before anyone opens the portal so the inside view doesn't anchor the findings.
+- **3. Inventory** produces one workbook tab per area (users, objects, properties, pipelines, workflows, email, SMS, integrations, keys), each row with an owner.
+- **4. Process maps, ERD, property diagnosis** turns the inventory into three artifacts a newcomer can read, including the association labels and the object each property really belongs on.
+- **5. Data integrity** produces the trusted-numbers sheet: for each metric, the exact query, the exclusions and an owner.
+- **6. Integration health and build approach** produces a verdict per integration: does it run today, how would anyone know it stopped, is native, iPaaS or custom code still the right way to build it, and which system owns each synced field.
+- **7. Scenario walkthroughs** follows each business event (a purchase, a refund, a handoff from a development rep to an account executive, a renewal) and marks it pass, partial or fail.
+- **8. Measurement chain, with 8b tracking QA and 8c funnel QA** traces a number from ad click to purchase and records the capture rate at each hop.
+- **9. Security and resilience, with 9b compliance** fills the risk register: keys, secrets, departures, AI steps without a person checking them, consent and disclosures.
+- **10. Operations and handoff** produces the RACI and the list of manual steps the system still depends on.
+- **11. Design review, score, roadmap** checks each build against the design principles, scores every area, and writes a 30/60/90 roadmap in which every item has an hour range.
+
+**Colors.** Blue boxes (1, 2, 9) lead with the CTO's lens: the rules, the risks, what a leader asks on day one. Green boxes (3 to 8, 10) lead with the admin's lens: what exists, whether it can be trusted, whether it runs, whether it can be handed over. The gold box is the deliverable.
+
+**What carries forward.** Findings flow to the right even when no arrow shows it: a failing integration in Step 6 becomes a risk-register row in Step 9; a broken scenario in Step 7 becomes a roadmap item in Step 11; the CTO questions from Step 2 are answered in the Step 11 report.
+
+**The pre-SOW quick pass.** The dashed lane at the bottom is a shortened route for a partner scoping a project before it is priced. It takes only the pieces that expose fixed-price risk: Step 2's CTO questions with the sponsor; the counts from Steps 3h, 3j and 3n (objects, properties, workflows, connected apps and keys); Step 5's duplicate and fill rates on a sample; and Steps 6a and 6b for every integration in scope. Its output is a list of risks written into the statement of work as assumptions. The full eleven steps then run as the first phase of delivery. See [Using this before a statement of work](#using-this-before-a-statement-of-work).
 
 ## Contents
 
